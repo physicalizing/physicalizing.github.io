@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400..700;1,400..700&display=swap');
+
+:root {
+  --font: "JetBrains Mono", ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+
+  --phys: #c2410c; --kin: #2563eb; --wm: #0f766e; --base: #7c3aed; --ref: #6b7280; --fall: #dc2626;
+  --page: #ffffff; --ink: #111111; --ink-2: #333333; --muted: #6b6b6b; --faint: #9b9b9b;
+  --rule: #e8e8e8; --rule-strong: #d0d0d0; --hover: #f6f6f6; --tile: #f4f4f1;
+
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 72px; --s9: 112px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --phys: #e2662b; --kin: #4f80ee; --wm: #14a394; --base: #9277f0; --ref: #71717a; --fall: #f87171;
+    --page: #0f0f11; --ink: #f4f4f5; --ink-2: #d4d4d8; --muted: #a1a1aa; --faint: #71717a;
+    --rule: #26262b; --rule-strong: #3f3f46; --hover: #18181b; --tile: #17171a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --phys: #e2662b; --kin: #4f80ee; --wm: #14a394; --base: #9277f0; --ref: #71717a; --fall: #f87171;
+  --page: #0f0f11; --ink: #f4f4f5; --ink-2: #d4d4d8; --muted: #a1a1aa; --faint: #71717a;
+  --rule: #26262b; --rule-strong: #3f3f46; --hover: #18181b; --tile: #17171a;
+  color-scheme: dark;
+}
