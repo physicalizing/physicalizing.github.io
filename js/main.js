@@ -36,8 +36,9 @@
     demo.classList.add('loading');
     frame = document.createElement('iframe');
     frame.title = 'PMM live demo';
-    /* cross-origin-isolated: lets the demo's networks use threads when this page is itself served with COOP + COEP */
-    frame.allow = 'cross-origin-isolated; autoplay; gamepad; fullscreen';
+    /* cross-origin-isolated: lets the demo's networks use threads when this page is itself served with COOP + COEP;
+       microphone: the gesture and dance demos can record your own audio (12-16) */
+    frame.allow = 'cross-origin-isolated; autoplay; gamepad; fullscreen; microphone';
     frame.addEventListener('load', function () {
       demo.classList.remove('loading'); demo.classList.add('loaded');
       frame.focus();                                         // the locomotion page is steered with the keyboard
