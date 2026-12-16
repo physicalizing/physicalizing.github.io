@@ -100,17 +100,12 @@ h1 { margin: 0; font-size: 40px; line-height: 48px; font-weight: 500; letter-spa
 .teaser { margin-top: var(--s7); }
 .teaser .pan { position: relative; background: #ffffff; }
 .teaser img { width: 100%; height: auto; }
-.teaser .snap { display: none; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .teaser .pan { border: 1px solid var(--rule); } }
 :root[data-theme="dark"] .teaser .pan { border: 1px solid var(--rule); }
 @media (max-width: 720px) {
   .teaser { padding-inline: 0; }
-  .teaser .pan { overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; border-inline: 0 !important; }
-  .teaser .pan::-webkit-scrollbar { display: none; }
-  .teaser img { width: 1070px; max-width: none; }
-  .teaser .snap { display: block; position: absolute; top: 0; left: var(--x); width: 1px; height: 1px; scroll-snap-align: center; }
+  .teaser .pan { border-inline: 0 !important; }
   .teaser > figcaption { padding-inline: var(--gutter) !important; }
-  .teaser > figcaption::after { content: " Swipe sideways to see all three."; color: var(--faint); }
 }
 
 .abs { margin: var(--s7) 0 0; max-width: 62ch; font-size: 20px; line-height: 32px; letter-spacing: -0.02em; color: var(--ink); text-wrap: pretty; }
